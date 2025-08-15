@@ -1,0 +1,21 @@
+{
+  "name": "classpessoa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "classPessoa.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node classPessoa.js",
+    "tps": "node classPes.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2"
+  }
+}
